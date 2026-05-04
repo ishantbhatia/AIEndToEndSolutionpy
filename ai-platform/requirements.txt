@@ -1,0 +1,59 @@
+# ── Core AI / LangChain ───────────────────────────────────────
+langchain>=0.3.0,<0.4
+langchain-community>=0.3.0,<0.4
+langchain-core>=0.3.0,<0.4
+langchain-text-splitters>=0.3.0,<0.4
+langchain-ollama>=0.2.0,<0.4
+langchain-huggingface>=0.1.0,<0.2
+langchain-qdrant>=0.2.0,<0.3
+langchain-postgres>=0.0.12,<0.1
+langgraph>=0.2.0,<0.4
+langsmith>=0.1.0,<0.4
+
+# ── Evaluation ────────────────────────────────────────────────
+ragas>=0.2.0,<0.3
+datasets>=3.0.0
+
+# ── Vector DB ─────────────────────────────────────────────────
+qdrant-client>=1.12.0,<2.0
+
+# ── SQL DB ────────────────────────────────────────────────────
+psycopg2-binary>=2.9.0,<3.0
+sqlalchemy>=2.0.0,<3.0
+
+# ── Embeddings / Models ──────────────────────────────────────
+sentence-transformers>=3.0.0,<4.0
+transformers>=4.40.0,<5.0
+torch>=2.0.0
+huggingface-hub>=0.25.0
+
+# ── Hybrid Search ─────────────────────────────────────────────
+singlestoredb>=1.7.0,<2.0
+
+# ── API ───────────────────────────────────────────────────────
+fastapi>=0.115.0,<1.0
+uvicorn[standard]>=0.32.0,<1.0
+pydantic>=2.0.0,<3.0
+pydantic-settings>=2.0.0,<3.0
+
+# ── Utilities ─────────────────────────────────────────────────
+python-dotenv>=1.0.0,<2.0
+python-multipart>=0.0.12
+httpx>=0.27.0,<1.0
+numpy>=1.26.0,<3.0
+pandas>=2.2.0,<3.0
+tiktoken>=0.8.0,<1.0
+
+# ── Document Loaders ─────────────────────────────────────────
+unstructured>=0.16.0
+pypdf>=5.0.0,<6.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+markdown>=3.5.0
+
+# ── Fine-tuning (optional — install separately if needed) ────
+# pip install -e ".[train]"
+# peft>=0.13.0
+# trl>=0.12.0
+# bitsandbytes>=0.44.0
+# accelerate>=1.0.0
